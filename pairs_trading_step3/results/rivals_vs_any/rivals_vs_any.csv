@@ -1,0 +1,5 @@
+,Return above cash %/yr,Sharpe,Max drawdown %,Trades,Winning trades %,Avg trade %,Trades closed by prices meeting %,Picked pairs in same industry %
+"Rivals, step 2 settings (same-day, no costs)",0.36,0.14,-7.98,9167.0,64.57,0.2,52.82,100.0
+"Any two stocks, step 2 settings (same-day, no costs)",0.89,0.29,-5.13,10735.0,67.69,0.43,58.52,38.86
+"Rivals, step 3 main (1-day delay, 10 bps)",-0.62,-0.24,-12.28,9145.0,62.44,-0.34,52.91,100.0
+"Any two stocks, step 3 main (1-day delay, 10 bps)",-0.27,-0.09,-6.79,10710.0,65.85,-0.12,58.61,38.86

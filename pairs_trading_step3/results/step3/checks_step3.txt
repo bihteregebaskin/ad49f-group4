@@ -1,0 +1,14 @@
+Check C: group starting 2013-05-01, 1-day delay, 10 bps per side
+  Pair PEG/XEL: bought XEL, shorted PEG, opened 2013-09-17, closed 2013-10-31
+  XEL: 17.86 -> 19.02 = +6.4940%
+  PEG: 20.55 -> 20.96 = +2.0099%
+  Before costs: +4.4842%; costs: 4 x 0.10% = 0.40%; after costs: +4.0842%
+  Code says: +4.0842%
+  MATCH
+
+Check D: 9145 trades, daily P&L sum differs from trade return in 0
+Check E: trades whose signal was NOT on the day before opening: 0
+  PASS
+
+Check F: SPY 2005-11-30 85.17 -> 2026-12-18 727.39, 21.05 years -> CAGR 10.73%
+  risk_report.csv says 10.73%

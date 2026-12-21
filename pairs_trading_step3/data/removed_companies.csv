@@ -1,0 +1,368 @@
+date,rem_ticker,rem_name,category
+2026-08-05,EA,Electronic Arts,acquired / merged
+2026-06-30,CAG,Conagra Brands,market-cap decline (shrank out)
+2026-06-22,POOL,Pool Corporation,market-cap decline (shrank out)
+2026-06-22,CPB,Campbell's,market-cap decline (shrank out)
+2026-06-02,EPAM,EPAM Systems,market-cap decline (shrank out)
+2026-05-07,CTRA,Coterra Energy,acquired / merged
+2026-04-09,HOLX,Hologic,acquired / merged
+2026-03-23,MTCH,Match Group,market-cap decline (shrank out)
+2026-03-23,MOH,Molina Healthcare,market-cap decline (shrank out)
+2026-03-23,LW,Lamb Weston,market-cap decline (shrank out)
+2026-03-23,PAYC,Paycom,market-cap decline (shrank out)
+2026-02-09,DAY,Dayforce,acquired / merged
+2025-12-22,LKQ,LKQ Corporation,market-cap decline (shrank out)
+2025-12-22,SOLS,Solstice Advanced Materials,market-cap decline (shrank out)
+2025-12-22,MHK,Mohawk Industries,market-cap decline (shrank out)
+2025-12-11,K,Kellanova,acquired / merged
+2025-11-28,IPG,Interpublic Group,acquired / merged
+2025-11-04,EMN,Eastman Chemical Co.,market-cap decline (shrank out)
+2025-10-31,KMX,CarMax,market-cap decline (shrank out)
+2025-09-22,ENPH,Enphase Energy,market-cap decline (shrank out)
+2025-09-22,CZR,Caesars Entertainment,market-cap decline (shrank out)
+2025-09-22,MKTX,MarketAxess,market-cap decline (shrank out)
+2025-08-28,WBA,Walgreens Boots Alliance,acquired / merged
+2025-07-23,HES,Hess Corporation,acquired / merged
+2025-07-18,ANSS,Ansys,acquired / merged
+2025-07-09,JNPR,Juniper Networks,acquired / merged
+2025-05-19,DFS,Discover Financial,acquired / merged
+2025-03-24,BWA,BorgWarner,market-cap decline (shrank out)
+2025-03-24,TFX,Teleflex,market-cap decline (shrank out)
+2025-03-24,CE,Celanese,market-cap decline (shrank out)
+2025-03-24,FMC,FMC Corporation,market-cap decline (shrank out)
+2024-12-23,QRVO,Qorvo,market-cap decline (shrank out)
+2024-12-23,AMTM,Amentum,market-cap decline (shrank out)
+2024-12-23,CTLT,Catalent,acquired / merged
+2024-11-26,MRO,Marathon Oil,acquired / merged
+2024-10-01,BBWI,"Bath & Body Works, Inc.",market-cap decline (shrank out)
+2024-09-23,AAL,American Airlines Group,market-cap decline (shrank out)
+2024-09-23,ETSY,Etsy,market-cap decline (shrank out)
+2024-09-23,BIO,Bio-Rad Laboratories,market-cap decline (shrank out)
+2024-06-24,RHI,Robert Half,market-cap decline (shrank out)
+2024-06-24,CMA,Comerica,market-cap decline (shrank out)
+2024-06-24,ILMN,"Illumina, Inc.",market-cap decline (shrank out)
+2024-05-08,PXD,Pioneer Natural Resources,acquired / merged
+2024-04-03,XRAY,Dentsply Sirona,market-cap decline (shrank out)
+2024-04-03,VFC,VF Corporation,market-cap decline (shrank out)
+2024-03-25,FLT,FLEETCOR Technologies,other / unspecified
+2024-03-18,WHR,Whirlpool Corporation,market-cap decline (shrank out)
+2024-03-18,ZION,Zions Bancorporation,market-cap decline (shrank out)
+2024-02-01,CDAY,Ceridian,other / unspecified
+2023-12-18,SEE,Sealed Air,market-cap decline (shrank out)
+2023-12-18,ALK,Alaska Air Group,market-cap decline (shrank out)
+2023-12-18,SEDG,SolarEdge,market-cap decline (shrank out)
+2023-10-18,OGN,Organon & Co.,market-cap decline (shrank out)
+2023-10-18,ATVI,Activision Blizzard,acquired / merged
+2023-10-03,DXC,DXC Technology,market-cap decline (shrank out)
+2023-09-18,LNC,Lincoln National Corporation,market-cap decline (shrank out)
+2023-09-18,NWL,Newell Brands,market-cap decline (shrank out)
+2023-08-25,AAP,Advance Auto Parts,other / unspecified
+2023-07-10,RE,Everest Re Group,other / unspecified
+2023-06-20,DISH,Dish Network,market-cap decline (shrank out)
+2023-05-04,FRC,First Republic Bank,other / unspecified
+2023-03-20,LUMN,Lumen Technologies,market-cap decline (shrank out)
+2023-03-15,SBNY,Signature Bank,other / unspecified
+2023-03-15,SIVB,SVB Financial Group,other / unspecified
+2023-01-05,VNO,Vornado Realty Trust,market-cap decline (shrank out)
+2022-12-22,ABMD,Abiomed,acquired / merged
+2022-12-19,FBHS,Fortune Brands Home & Security,market-cap decline (shrank out)
+2022-12-19,MBC,MasterBrand,market-cap decline (shrank out)
+2022-11-01,TWTR,Twitter,acquired / merged
+2022-10-12,NLSN,Nielsen Holdings,acquired / merged
+2022-10-03,CTXS,Citrix Systems,acquired / merged
+2022-10-03,DRE,Duke Realty,acquired / merged
+2022-09-19,PVH,PVH,market-cap decline (shrank out)
+2022-09-19,PENN,Penn Entertainment,market-cap decline (shrank out)
+2022-06-21,UA,Under Armour (Class C),market-cap decline (shrank out)
+2022-06-21,UAA,Under Armour (Class A),market-cap decline (shrank out)
+2022-06-21,IPGP,IPG Photonics,market-cap decline (shrank out)
+2022-06-08,CERN,Cerner,acquired / merged
+2022-04-11,DISCA,"Discovery, Inc.",acquired / merged
+2022-04-11,DISCK,"Discovery, Inc.",acquired / merged
+2022-04-04,PBCT,People's United Financial,acquired / merged
+2022-03-02,INFO,IHS Markit,acquired / merged
+2022-02-15,XLNX,Xilinx,acquired / merged
+2022-02-03,GPS,Gap,market-cap decline (shrank out)
+2021-12-20,LEG,Leggett & Platt,market-cap decline (shrank out)
+2022-01-10,WLTW,Willis Towers Watson,other / unspecified
+2021-12-20,HBI,Hanesbrands,market-cap decline (shrank out)
+2021-12-20,WU,Western Union,market-cap decline (shrank out)
+2021-12-14,KSU,Kansas City Southern,acquired / merged
+2021-09-20,PRGO,Perrigo,market-cap decline (shrank out)
+2021-09-20,UNM,Unum,market-cap decline (shrank out)
+2021-09-20,NOV,Nov,market-cap decline (shrank out)
+2021-08-30,MXIM,Maxim Integrated,acquired / merged
+2021-07-21,ALXN,Alexion Pharmaceuticals,acquired / merged
+2021-06-04,HFC,HollyFrontier,market-cap decline (shrank out)
+2021-05-14,FLIR,FLIR Systems,acquired / merged
+2021-04-20,VAR,Varian Medical Systems,acquired / merged
+2021-03-22,FLS,Flowserve,market-cap decline (shrank out)
+2021-03-22,SLG,SL Green Realty,market-cap decline (shrank out)
+2021-03-22,XRX,Xerox,market-cap decline (shrank out)
+2021-03-22,VNT,Vontier,market-cap decline (shrank out)
+2021-02-12,FTI,TechnipFMC,spin-off / restructuring
+2021-01-21,CXO,Concho Resources,acquired / merged
+2021-01-07,TIF,Tiffany & Co,acquired / merged
+2020-12-21,AIV,Apartment Investment & Management,spin-off / restructuring
+2020-10-12,NBL,Noble Energy,acquired / merged
+2020-10-07,ETFC,E-Trade,acquired / merged
+2020-09-21,HRB,H&R Block,market-cap decline (shrank out)
+2020-09-21,COTY,Coty,market-cap decline (shrank out)
+2020-09-21,KSS,Kohl's,market-cap decline (shrank out)
+2020-06-22,ADS,Alliance Data Systems,market-cap decline (shrank out)
+2020-06-22,HOG,Harley-Davidson,market-cap decline (shrank out)
+2020-06-22,JWN,Nordstrom,market-cap decline (shrank out)
+2020-05-22,HP,Helmerich & Payne,market-cap decline (shrank out)
+2020-05-12,CPRI,Capri Holdings,market-cap decline (shrank out)
+2020-05-12,AGN,Allergan,acquired / merged
+2020-04-06,M,Macy's,market-cap decline (shrank out)
+2020-04-06,RTN,Raytheon Company,acquired / merged
+2020-04-01,ARNC,Arconic,other / unspecified
+2020-03-02,XEC,Cimarex Energy,acquired / merged
+2020-01-28,WCG,WellCare,acquired / merged
+2019-12-23,AMG,Affiliated Managers Group,market-cap decline (shrank out)
+2019-12-23,TRIP,TripAdvisor,market-cap decline (shrank out)
+2019-12-23,MAC,Macerich,market-cap decline (shrank out)
+2019-12-09,STI,SunTrust Banks,acquired / merged
+2019-12-05,VIAB,Viacom,acquired / merged
+2019-11-21,CELG,Celgene,acquired / merged
+2019-10-03,NKTR,Nektar Therapeutics,market-cap decline (shrank out)
+2019-09-26,JEF,"[[Jefferies Finanref name=""Sept28"" />",other / unspecified
+2019-09-23,TSS,TSYS,acquired / merged
+2019-08-09,APC,Anadarko Petroleum,acquired / merged
+2019-08-09,FL,Foot Locker,market-cap decline (shrank out)
+2019-07-15,RHT,Red Hat,acquired / merged
+2019-07-01,LLL,L3 Technologies,acquired / merged
+2019-06-11,BMS,Bemis,acquired / merged
+2019-06-07,MAT,Mattel,acquired / merged
+2019-06-03,DWDP,DuPont,other / unspecified
+2019-06-03,FLR,Fluor Corporation,spin-off / restructuring
+2019-04-02,BHF,Brighthouse Financial,spin-off / restructuring
+2019-03-19,FOXA,21st Century Fox,acquired / merged
+2019-03-19,FOX,21st Century Fox,acquired / merged
+2019-02-27,GT,The Goodyear Tire & Rubber Company,acquired / merged
+2019-02-15,NFX,Newfield Exploration,acquired / merged
+2019-01-18,PCG,Pacific Gas & Electric Company,bankruptcy / distress
+2019-01-02,SCG,SCANA,acquired / merged
+2018-12-24,ESRX,Express Scripts,acquired / merged
+2018-12-03,COL,Rockwell Collins,acquired / merged
+2018-12-03,AET,Aetna,acquired / merged
+2018-12-03,SRCL,Stericycle,market-cap decline (shrank out)
+2018-11-13,EQT,EQT Corporation,spin-off / restructuring
+2018-11-06,CA,CA Technologies,acquired / merged
+2018-10-11,EVHC,Envision Healthcare,acquired / merged
+2018-10-01,ANDV,Andeavor,acquired / merged
+2018-09-14,XL,XL Group,acquired / merged
+2018-08-28,GGP,GGP,acquired / merged
+2018-07-02,DPS,Dr Pepper Snapple Group,acquired / merged
+2018-06-20,TWX,Time Warner,acquired / merged
+2018-06-18,RRC,Range Resources,market-cap decline (shrank out)
+2018-06-18,AYI,Acuity Brands,market-cap decline (shrank out)
+2018-06-07,MON,Monsanto,acquired / merged
+2018-06-05,NAVI,Navient,acquired / merged
+2018-05-31,WYN,Wyndham Worldwide,spin-off / restructuring
+2018-04-04,CSRA,CSRA,acquired / merged
+2018-03-19,SIG,Signet Jewelers,market-cap decline (shrank out)
+2018-03-19,PDCO,Patterson Companies,market-cap decline (shrank out)
+2018-03-19,CHK,Chesapeake Energy,market-cap decline (shrank out)
+2018-03-07,SNI,Scripps Networks Interactive,acquired / merged
+2018-01-03,BCR,CR Bard,acquired / merged
+2017-11-15,Q,QuintilesIMS,other / unspecified
+2017-10-13,LVLT,Level 3 Communications,acquired / merged
+2017-09-18,SPLS,Staples,acquired / merged
+2017-09-01,DOW,Dow Chemical Company,acquired / merged
+2017-09-01,DD,DuPont,acquired / merged
+2017-08-29,WFM,Whole Foods Market,acquired / merged
+2017-08-08,AN,AutoNation,spin-off / restructuring
+2017-07-26,RIG,Transocean,market-cap decline (shrank out)
+2017-07-26,BBBY,Bed Bath & Beyond,market-cap decline (shrank out)
+2017-07-26,MUR,Murphy Oil,market-cap decline (shrank out)
+2017-07-26,MNK,Mallinckrodt,market-cap decline (shrank out)
+2017-07-26,RAI,Reynolds American,acquired / merged
+2017-07-07,BHI,Baker Hughes,acquired / merged
+2017-06-19,YHOO,Yahoo!,acquired / merged
+2017-06-19,TDC,Teradata,market-cap decline (shrank out)
+2017-06-19,R,Ryder System,market-cap decline (shrank out)
+2017-06-19,MJN,Mead Johnson,acquired / merged
+2017-06-02,TGNA,Tegna,other / unspecified
+2017-04-05,DNB,Dun & Bradstreet,acquired / merged
+2017-04-04,SWN,Southwestern Energy,acquired / merged
+2017-03-20,URBN,Urban Outfitters,market-cap decline (shrank out)
+2017-03-20,FTR,Frontier Communications,market-cap decline (shrank out)
+2017-03-20,FSLR,First Solar,market-cap decline (shrank out)
+2017-03-16,HAR,Harman International,acquired / merged
+2017-03-13,LLTC,Linear Technology,acquired / merged
+2017-03-02,ENDP,Endo International,acquired / merged
+2017-03-01,PBI,Pitney Bowes,acquired / merged
+2017-02-28,SE,Spectra Energy,acquired / merged
+2017-01-05,STJ,St Jude Medical,acquired / merged
+2016-12-02,OI,Owens-Illinois,market-cap decline (shrank out)
+2016-12-02,LM,Legg Mason,market-cap decline (shrank out)
+2016-11-01,AA,Alcoa,other / unspecified
+2016-09-30,DO,Diamond Offshore Drilling,other / unspecified
+2016-09-22,HOT,Starwood,acquired / merged
+2016-09-08,EMC,EMC Corporation,acquired / merged
+2016-09-06,TYC,Tyco International,acquired / merged
+2016-07-05,CPGX,Columbia Pipeline Group,acquired / merged
+2016-07-01,GAS,AGL Resources,acquired / merged
+2016-07-01,TE,TECO Energy,acquired / merged
+2016-06-22,CVC,Cablevision Systems,acquired / merged
+2016-06-03,BXLT,Baxalta,acquired / merged
+2016-05-31,CCE,Coca-Cola Enterprises,acquired / merged
+2016-05-23,ARG,Airgas,acquired / merged
+2016-05-18,TWC,Time Warner Cable,acquired / merged
+2016-05-13,SNDK,SanDisk,acquired / merged
+2016-05-03,ADT,ADT,acquired / merged
+2016-04-25,GME,GameStop,acquired / merged
+2016-04-18,THC,Tenet Healthcare,other / unspecified
+2016-04-04,CAM,Cameron International,acquired / merged
+2016-03-30,POM,Pepco Holdings,acquired / merged
+2016-03-30,ESV,Ensco,acquired / merged
+2016-03-07,GMCR,Keurig Green Mountain,acquired / merged
+2016-03-04,CNX,Consol Energy,other / unspecified
+2016-02-22,PCL,Plum Creek Timber,other / unspecified
+2016-02-01,PCP,Precision Castparts Corporation,other / unspecified
+2016-02-01,BRCM,Broadcom Corporation,other / unspecified
+2016-01-19,ACE,Chubb,acquired / merged
+2016-01-05,FOSL,Fossil Group,acquired / merged
+2015-12-29,ALTR,Altera,other / unspecified
+2015-12-15,CMCSK,Comcast K Corp,other / unspecified
+2015-12-01,CSC,Computer Sciences Corporation,other / unspecified
+2015-11-19,SIAL,Sigma-Aldrich,acquired / merged
+2015-11-18,GNW,Genworth Financial,other / unspecified
+2015-11-02,HCBK,Hudson City Bancorp,other / unspecified
+2015-10-07,JOY,Joy Global,market-cap decline (shrank out)
+2015-09-02,HSP,Hospira,other / unspecified
+2015-08-28,PLL,Pall Corporation,other / unspecified
+2015-07-29,DTV,DirecTV,acquired / merged
+2015-07-20,NE,Noble Corporation,spin-off / restructuring
+2015-07-08,FDO,Family Dollar,acquired / merged
+2015-07-06,KRFT,Kraft Foods,acquired / merged
+2015-07-02,ATI,Allegheny Technologies,other / unspecified
+2015-07-01,TEG,Integrys Energy Group,other / unspecified
+2015-07-01,QEP,QEP Resources,spin-off / restructuring
+2015-06-11,LO,Lorillard Tobacco Company,acquired / merged
+2015-04-07,WIN,Windstream Communications,market-cap decline (shrank out)
+2015-03-23,AGN,Allergan,acquired / merged
+2015-03-23,DNR,Denbury Resources,market-cap decline (shrank out)
+2015-03-23,NBR,Nabors Industries,market-cap decline (shrank out)
+2015-03-23,AVP,Avon Products,market-cap decline (shrank out)
+2015-03-18,CFN,Carefusion,acquired / merged
+2015-03-12,PETM,PetSmart,acquired / merged
+2015-01-27,SWY,Safeway,acquired / merged
+2015-01-27,COV,Covidien,acquired / merged
+2014-12-05,BMS,Bemis Company,market-cap decline (shrank out)
+2014-11-05,JBL,Jabil Circuit,market-cap decline (shrank out)
+2014-09-20,BTU,Peabody Energy,market-cap decline (shrank out)
+2014-09-20,GHC,Graham Holdings,market-cap decline (shrank out)
+2014-08-18,RDC,Rowan Companies,market-cap decline (shrank out)
+2014-07-02,X,United States Steel,market-cap decline (shrank out)
+2014-07-01,FRX,Forest Laboratories,acquired / merged
+2014-06-20,IGT,International Game Technology,market-cap decline (shrank out)
+2014-05-08,LSI,LSI Corporation,acquired / merged
+2014-05-01,BEAM,Suntory Global Spirits,acquired / merged
+2014-05-01,SLM,SLM Corporation,spin-off / restructuring
+2014-04-02,CLF,Cliffs Natural Resources,market-cap decline (shrank out)
+2014-03-21,WPX,WPX Energy,market-cap decline (shrank out)
+2014-01-24,LIFE,Life Technologies,acquired / merged
+2013-12-23,ANF,Abercrombie & Fitch,market-cap decline (shrank out)
+2013-12-23,JDSU,JDS Uniphase,market-cap decline (shrank out)
+2013-12-23,TER,Teradyne,market-cap decline (shrank out)
+2013-12-10,MOLX,Molex,acquired / merged
+2013-12-02,JCP,JCPenney,spin-off / restructuring
+2013-11-13,NYX,NYSE Euronext,acquired / merged
+2013-10-29,DELL,Dell,acquired / merged
+2013-09-20,AMD,Advanced Micro Devices,market-cap decline (shrank out)
+2013-09-20,SAI,SAIC,market-cap decline (shrank out)
+2013-09-10,BMC,BMC Software,acquired / merged
+2013-07-08,S,Sprint Nextel,acquired / merged
+2013-07-01,APOL,Apollo Education Group,market-cap decline (shrank out)
+2013-06-21,FHN,First Horizon,spin-off / restructuring
+2013-06-06,HNZ,Heinz,acquired / merged
+2013-05-23,DF,Dean Foods,spin-off / restructuring
+2013-05-08,CVH,Coventry Health Care,acquired / merged
+2013-04-30,PCS,MetroPCS,acquired / merged
+2013-02-15,BIG,Big Lots,market-cap decline (shrank out)
+2013-01-02,FII,Federated Investors,spin-off / restructuring
+2012-12-21,TIE,Titanium Metals,acquired / merged
+2012-12-11,RRD,RR Donnelley,market-cap decline (shrank out)
+2012-12-03,CBE,Cooper Industries,acquired / merged
+2012-10-10,SUN,Sunoco,acquired / merged
+2012-10-02,ANR,Alpha Natural Resources,other / unspecified
+2012-10-02,KFT,Kraft Foods,other / unspecified
+2012-10-01,LXK,Lexmark,spin-off / restructuring
+2012-10-01,DV,DeVry,acquired / merged
+2012-09-05,SHLD,Sears Holdings,other / unspecified
+2012-07-31,GR,Goodrich Corporation,acquired / merged
+2012-07-02,PGN,Progress Energy,acquired / merged
+2012-06-29,SLE,Sara Lee Corporation,other / unspecified
+2012-06-05,NVLS,Novellus Systems,acquired / merged
+2012-05-21,MMI,Motorola Mobility,acquired / merged
+2012-05-17,EP,El Paso Corporation,acquired / merged
+2012-04-23,SVU,Supervalu,spin-off / restructuring
+2012-04-03,MHS,Medco Health Solutions,acquired / merged
+2012-03-13,CEG,Constellation Energy Group,acquired / merged
+2011-12-31,CPWR,Compuware,market-cap decline (shrank out)
+2011-12-20,TLAB,Tellabs,spin-off / restructuring
+2011-12-16,AKS,AK Steel,market-cap decline (shrank out)
+2011-12-16,MWW,Monster Worldwide,market-cap decline (shrank out)
+2011-12-16,WFR,MEMC Electronic Materials,market-cap decline (shrank out)
+2011-12-12,GAS,Nicor Gas,acquired / merged
+2011-11-18,JNS,Janus Capital Group,market-cap decline (shrank out)
+2011-10-31,ITT,ITT,spin-off / restructuring
+2011-10-14,CEPH,Cephalon,acquired / merged
+2011-09-23,NSM,National Semiconductor,acquired / merged
+2011-07-05,MI,Marshall & Ilsley,acquired / merged
+2011-06-30,RSH,RadioShack,market-cap decline (shrank out)
+2011-06-01,MEE,Massey Energy,acquired / merged
+2011-04-27,NOVL,Novell,acquired / merged
+2011-04-01,GENZ,Genzyme,acquired / merged
+2011-03-31,Q,Qwest Communications,acquired / merged
+2011-02-28,MFE,McAfee,acquired / merged
+2011-02-25,AYE,Allegheny Energy,acquired / merged
+2011-01-03,MDP,Meredith Corp,spin-off / restructuring
+2010-12-17,KG,King Pharmaceuticals,acquired / merged
+2010-12-17,EK,Eastman Kodak,market-cap decline (shrank out)
+2010-12-17,ODP,Office Depot,market-cap decline (shrank out)
+2010-12-17,NYT,The New York Times Company,market-cap decline (shrank out)
+2010-11-17,PTV,Pactiv,acquired / merged
+2010-08-26,SII,Smith International,acquired / merged
+2010-07-14,MIL,Millipore,acquired / merged
+2010-06-30,STR,Questar,other / unspecified
+2010-06-28,XTO,XTO Energy,acquired / merged
+2010-04-29,BJS,BJ Services,acquired / merged
+2010-02-26,RX,IMS Health,acquired / merged
+2009-12-18,CIEN,Ciena,market-cap decline (shrank out)
+2009-12-18,DYN,Dynegy,market-cap decline (shrank out)
+2009-12-18,KBH,KB Home,market-cap decline (shrank out)
+2009-12-18,CVG,Convergys,market-cap decline (shrank out)
+2009-12-18,MBI,MBIA,market-cap decline (shrank out)
+2009-11-03,SGP,Schering-Plough,acquired / merged
+2009-09-28,CBE,Cooper Industries,other / unspecified
+2009-08-19,CTX,Centex Corp.,acquired / merged
+2009-06-25,TEL,TE Connectivity,other / unspecified
+2009-06-05,COV,Covidien,other / unspecified
+2009-03-03,ACAS,American Capital,other / unspecified
+2009-03-03,JNY,Jones Apparel Group,other / unspecified
+2008-12-31,WB,Wachovia Bank,acquired / merged
+2008-09-16,LEH,Lehman Brothers,bankruptcy / distress
+2008-09-12,FRE,Freddie Mac,other / unspecified
+2008-09-12,FNM,Fannie Mae,other / unspecified
+2008-07-01,CFC,Countrywide Financial Corp,other / unspecified
+2008-06-23,BC,Brunswick,market-cap decline (shrank out)
+2008-06-23,OMX,OfficeMax,market-cap decline (shrank out)
+2008-06-10,ABK,Ambac Financial,other / unspecified
+2007-12-20,TRB,Tribune Media,acquired / merged
+2007-12-13,DJ,Dow Jones,acquired / merged
+2007-10-26,AV,Avaya,acquired / merged
+2007-10-02,SLR,Solectron,acquired / merged
+2007-10-01,NCR,NCR Corporation,spin-off / restructuring
+2007-09-27,MXIM,Maxim Integrated Products,bankruptcy / distress
+2007-09-26,FDC,First Data,acquired / merged
+2007-08-24,KSE,KeySpan,acquired / merged
+2007-07-02,ADCT,ADC Telecommunications,other / unspecified
+2007-03-30,TSG,Sabre Corporation,acquired / merged
+2007-01-10,SBL,Symbol Technologies,acquired / merged
+2006-06-02,ABS,Albertsons,acquired / merged
+2005-11-18,T,AT&T Corporation,acquired / merged
+2005-07-01,GLK,Great Lakes Chemical,acquired / merged
